@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/DSA-DOC-CSVService/DSA-DOC-CSVService/DSA-DOC-CSVService.iml" filepath="$PROJECT_DIR$/DSA-DOC-CSVService/DSA-DOC-CSVService/DSA-DOC-CSVService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA-NoSQL-MongoDBService/DSA-NoSQL-MongoDBService/DSA-NoSQL-MongoDBService.iml" filepath="$PROJECT_DIR$/DSA-NoSQL-MongoDBService/DSA-NoSQL-MongoDBService/DSA-NoSQL-MongoDBService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA-SQL-JDBCService/DSA-SQL-JDBCService/DSA-SQL-JDBCService.iml" filepath="$PROJECT_DIR$/DSA-SQL-JDBCService/DSA-SQL-JDBCService/DSA-SQL-JDBCService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA-SQL-JPAService/DSA-SQL-JPAService/DSA-SQL-JPAService.iml" filepath="$PROJECT_DIR$/DSA-SQL-JPAService/DSA-SQL-JPAService/DSA-SQL-JPAService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA-SparkSQL-Service/DSA-SparkSQL-Service/DSA-SparkSQL-Service.iml" filepath="$PROJECT_DIR$/DSA-SparkSQL-Service/DSA-SparkSQL-Service/DSA-SparkSQL-Service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA-WEB-RESTService/DSA-WEB-RESTService/DSA-WEB-RESTService.iml" filepath="$PROJECT_DIR$/DSA-WEB-RESTService/DSA-WEB-RESTService/DSA-WEB-RESTService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DSA-WEB-VaadinService/DSA-WEB-VaadinService/DSA-WEB-VaadinService.iml" filepath="$PROJECT_DIR$/DSA-WEB-VaadinService/DSA-WEB-VaadinService/DSA-WEB-VaadinService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/fdbo_study_case.iml" filepath="$PROJECT_DIR$/.idea/fdbo_study_case.iml" />
+    </modules>
+  </component>
+</project>

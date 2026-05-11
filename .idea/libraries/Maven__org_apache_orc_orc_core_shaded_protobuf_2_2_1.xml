@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Maven: org.apache.orc:orc-core:shaded-protobuf:2.2.1">
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/org/apache/orc/orc-core/2.2.1/orc-core-2.2.1-shaded-protobuf.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$MAVEN_REPOSITORY$/org/apache/orc/orc-core/2.2.1/orc-core-2.2.1-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$MAVEN_REPOSITORY$/org/apache/orc/orc-core/2.2.1/orc-core-2.2.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

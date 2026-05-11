@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/DSA-SQL-JPAService/DSA-SQL-JPAService/pom.xml" />
+        <option value="$PROJECT_DIR$/DSA-SQL-JDBCService/DSA-SQL-JDBCService/pom.xml" />
+        <option value="$PROJECT_DIR$/DSA-SparkSQL-Service/DSA-SparkSQL-Service/pom.xml" />
+        <option value="$PROJECT_DIR$/DSA-DOC-CSVService/DSA-DOC-CSVService/pom.xml" />
+        <option value="$PROJECT_DIR$/DSA-NoSQL-MongoDBService/DSA-NoSQL-MongoDBService/pom.xml" />
+        <option value="$PROJECT_DIR$/DSA-WEB-RESTService/DSA-WEB-RESTService/pom.xml" />
+        <option value="$PROJECT_DIR$/DSA-WEB-VaadinService/DSA-WEB-VaadinService/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="openjdk-21" project-jdk-type="JavaSDK" />
+</project>

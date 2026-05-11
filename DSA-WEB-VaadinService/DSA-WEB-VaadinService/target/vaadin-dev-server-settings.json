@@ -1,0 +1,18 @@
+{
+  "frontendFolder": "C:/Users/razva/Downloads/fdbo_study_case/DSA-WEB-VaadinService/DSA-WEB-VaadinService/./src/main/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "C:/Users/razva/Downloads/fdbo_study_case/DSA-WEB-VaadinService/DSA-WEB-VaadinService/./src/main/frontend/generated/jar-resources",
+  "staticOutput": "C:/Users/razva/Downloads/fdbo_study_case/DSA-WEB-VaadinService/DSA-WEB-VaadinService/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "C:\\Users\\razva\\Downloads\\fdbo_study_case\\DSA-WEB-VaadinService\\DSA-WEB-VaadinService\\target\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "C:\\Users\\razva\\Downloads\\fdbo_study_case\\DSA-WEB-VaadinService\\DSA-WEB-VaadinService\\target\\classes\\META-INF\\VAADIN\\webapp",
+  "devBundleOutput": "C:/Users/razva/Downloads/fdbo_study_case/DSA-WEB-VaadinService/DSA-WEB-VaadinService/target/dev-bundle/webapp",
+  "devBundleStatsOutput": "C:/Users/razva/Downloads/fdbo_study_case/DSA-WEB-VaadinService/DSA-WEB-VaadinService/target/dev-bundle/config",
+  "i18nOutput": "target/classes/vaadin-i18n",
+  "jarResourcesFolder": "C:/Users/razva/Downloads/fdbo_study_case/DSA-WEB-VaadinService/DSA-WEB-VaadinService/./src/main/frontend/generated/jar-resources",
+  "themeName": "",
+  "clientServiceWorkerSource": "C:\\Users\\razva\\Downloads\\fdbo_study_case\\DSA-WEB-VaadinService\\DSA-WEB-VaadinService\\target\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}
